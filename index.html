@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <title>Stories</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app" class="story-frame is-loading">
+    <div class="progress" id="progress" aria-hidden="true"></div>
+    <img id="story-image" class="story-image" alt="" draggable="false" />
+    <div class="tap-zones" id="tap-zones" hidden>
+      <button type="button" class="tap-zone tap-zone--left" id="tap-left" aria-label="Previous story"></button>
+      <button type="button" class="tap-zone tap-zone--right" id="tap-right" aria-label="Next story"></button>
+      <a
+        class="tap-zone tap-zone--right telegram-hit"
+        id="telegram-hit"
+        href="https://t.me/victuallyiam"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Open Telegram"
+        hidden
+      ></a>
+    </div>
+    <div class="loader" id="loader" aria-busy="true" aria-label="Loading">
+      <img class="loader__image" src="assets/1.png" alt="" draggable="false" />
+      <div class="loader__spinner" aria-hidden="true"></div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
